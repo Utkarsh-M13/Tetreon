@@ -1,0 +1,11 @@
+{
+    "appName": {
+        "message": "Tetris"
+    },
+    "appShortName": {
+        "message": "Tetris"
+    },
+    "appDescription": {
+        "message": "Plays Tetris"
+    }
+}

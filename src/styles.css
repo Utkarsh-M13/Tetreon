@@ -1,0 +1,97 @@
+@font-face {
+  font-family: 'orbitron';
+  src: url('../assets/fonts/Lato,Orbitron/Orbitron/Orbitron-VariableFont_wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  height: 575px;
+  width: 250px;
+  background-color: black;
+  padding: 0;
+  margin: 0;
+}
+.container {
+  position: relative;
+  height: 575px;
+  width: 250px;
+  box-shadow: 0px 0px 5px #350453;
+  padding-top: 10px;
+  background-color: black;
+} 
+.boardContainer {
+  display: grid;
+    background-color: black;
+}
+.display {
+  height: 70px;
+  border-top: 5px solid #9d00ff;
+  background-color: black;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.top {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: absolute;
+  background-color: transparent;
+  align-items: center;
+  width: 100%;
+}
+.title {
+  font-family: 'orbitron';
+  font-size: 40px;
+  text-align: right;
+  background-color: black;
+  color: #9d00ff;
+  flex-grow: 1;
+  flex: 1;
+}
+.score {
+  color: #9d00ff;
+  font-family: 'orbitron';
+  flex-grow: 1;
+  text-align: center;
+  font-size: 40px;
+  vertical-align: bottom;
+  background-color: transparent;
+  flex: 1;
+}
+
+.highScore {
+  color: #aa47e8;
+  padding-top: 4px;
+    font-family: 'orbitron';
+    flex-grow: 1;
+    text-align: center;
+    font-size: 16px;
+    vertical-align: bottom;
+    background-color: transparent;
+    flex: 1;
+}
+
+.retry {
+  width: 75px;
+  background-color: transparent;
+  padding: none;
+  border: none;
+  box-shadow: none;
+  outline: none;
+}
+
+.retryImg {
+  filter: invert(100%) sepia(100%) saturate(0%) hue-rotate(202deg) brightness(106%) contrast(101%);
+  width: 100%;
+}
+
+.next {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
